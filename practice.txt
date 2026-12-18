@@ -1,0 +1,69 @@
+#Q1
+print("Hello, World! Welcome to Python")
+print("Twinkle, twinkle, little star,\nHow I wonder what you are!")
+
+#Q2
+
+name = "Bhanu"
+age = 23
+height =6.1
+is_student = True
+
+print("The name of the student is " + name + ". He is "+str(age) + " year old and his heiight is " + str(height) + " and is he a student : "+ str(is_student))
+
+#Q3
+
+fav_food = input("tell me your favourate food : ")
+print("Wow I also like ",fav_food)
+#Q4
+
+num1 = int(input("Enter your fst value : "))
+num2 = int(input("Enter your sec value : "))
+
+sum = num1 + num2
+diff = num1 - num2
+prod = num1 * num2
+quot = num1 / num2
+
+print('sum of values :' ,sum)
+print('Difference of values :',diff )
+print('Product of values :' ,prod)
+print('Quotient of values :',quot )
+
+
+#Q5
+#num = int(input("Enter your value : "))
+
+#Method 1
+
+num_square = num1 * num1
+num_cube =  num1 * num1 * num1
+print("Square of the value: ",num_square)
+print("cube of the value: ",num_cube)
+
+
+#Method 2 : 
+
+print("Square of the value is : ",num**2)
+print("Cube of the value is : ",num**3)
+
+#Q6
+
+print('Harry said, "Python is awesome!"\nThis is on a new line.\nThis is a tab -> \t <- here')
+
+
+# DAY 2 LOOPS : 
+
+
+
+check = int(input("Enter number to check "))
+
+if(check > 0 ):
+  print("numbeer is Positive ")
+elif (check < 0):
+  print("Number is negative ")
+else:
+  print("number is equal to 0")
+  
+
+  

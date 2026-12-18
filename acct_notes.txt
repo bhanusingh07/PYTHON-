@@ -1,0 +1,59 @@
+# Basic notes of lecture : day 1 of python .....
+
+# data type and variables on python
+
+In python variables are used to store data that can be used and manipulatted throught a program . A variable is created when an = (asign)  value with it ...
+
+ex a = 23 
+age = 34
+
+DAY === 2 
+
+# Python basics ... 
+'''print("hellow world") # PRINT 
+print("hellow bhanu ")
+print("hellow singh")
+
+age = 34 # VALUE ASSIGN 
+
+bhanu = 'bhanu is a name ' # STRING ASSIGN
+
+print(bhanu)
+
+a = 10
+print(a)
+print(type(a)) # typecating  
+b = str(a) # changing the data type via storing into new variable 
+print(b)
+print(type(b))
+
+pi = 3.1416
+print(type(pi)) 
+
+#CHANGING THE PI DATA TYPE FROM FLOAT INTO INT 
+
+t = int(pi)
+print(type(t))
+
+'''
+
+''' # TAKING INPUT FROM USER : 
+name = input("Enter your name : ")
+age = int(input("Enter  your age : "))
+
+print( "hi ,{name} you are {age} year old")
+'''
+
+# Escape sequence : 
+'''
+print("hellow \n world")
+print("hellow \t world")
+print("hellow \\ world")
+print("hellow 'world'")
+print('hellow "world" ')
+'''
+# print statments :  
+
+'''
+print('bhanu is a bad guy and '"good guy" ,5,sep=" , ")
+'''

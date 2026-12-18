@@ -1,0 +1,133 @@
+
+operators : operators are one of the  tokens which trigger some actions which does processing which converts inpputs into new product 
+
+type of operator :
+
+# Arthmatic operators 
+
+a = 100
+b =  2
+
+print(" a + b = " ,a + b)
+print(" a - b = " ,a - b)
+print(" a * b = " ,a * b)
+print(" a % b = " ,a % b)
+print(" a / b = " ,a / b)
+print(" a // b = " ,a // b)
+
+#Conditional Operator ( Boolean TRUE OR FALSE ) 
+
+print( a > 4) 
+print( a < 4)
+print( a >= 4)
+print( a <= 4)
+print(a == 4)#Is a equal to 4 ?
+print(a == 100)#Is a equal to 100 ?
+print(a != 4)#Is a is not equal to 4 ?
+
+# LOGICAL OPERATORS : OPERATION ON BOOLEAN
+# AND , OR , NOT 
+
+c = True
+d = False
+
+# LOCIGAL OPERATOR 
+# 1.And operator 
+print(c and c)
+print(c and d)
+print(d and c)
+print(d and d)
+
+# OR operator 
+
+print(c or c)
+print(c or d)
+print(d or c)
+print(d or d)
+
+#NOT operator 
+print(not(c))
+print(not(d))
+
+#Assigment operator 
+a = 42 
+print(a)
+
+a += 4 #add 4 then equal
+print(a)
+
+a -= 4 #sub 4 then equal
+print(a) 
+
+a *= 2#multi by 2 then equal
+print(a)
+
+a /= 2 #div by 2 then equal
+print(float(a))
+
+a %= 2 # module by 2 then equal
+print(a)
+
+a //= 2 #floar div by 2  then equal
+print(a)
+
+a **= 2 #exponential by 2 then equal
+print(a)
+
+# DAY 2
+
+cantrol : cantrol is definea as the basic logic building block in python 
+
+if : first condition is true 
+ print("fjkg;'ofjhfd;lgejh[]")
+elif: if first fail then this
+ print(7938745897)
+else: if evey condition fail 
+ print(bhad me jao :)
+
+ # Another example : 
+
+a = int(input("Enter your age"))
+ if (a >19 ):
+  print("you can vote now\nThank you ;)")
+
+elif(a == 19):
+  print("Apply for voter Id card first : ")
+elif(a == 0):
+  print("Lwda pakad")
+else:
+  print("you can not vote ;( ")
+
+# match case : similar to switch else statment ..
+
+'''
+match a :
+  case 1 :
+     print("laawde paida to ho ja phale ")
+  case 18:
+     print("18 ka ho gya to kya voter card to banwa phale jhatuu")
+  case 19:
+    print("you can vote now :)")
+  case _:
+    print("Lawde gaad mara koi bhi button daba vote to modi ji ko hi jaye gi ;)")
+
+
+# FOR LOOP : used to itrate over a list arrray etc...
+'''
+for i in range(1, 6):
+  print(i)
+
+a = int(input("Enter a value to writ its table : "))
+for i in range(1, 11):
+ print("a X ",i, "=", a*i)
+
+# WHILE LOOP :Never ending loop until the given condition is true . EX ;
+
+count = 1 
+while count > 0:
+  count = count +1 
+  print(count)
+  if count ==  69:
+    break
+
+
