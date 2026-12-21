@@ -1,5 +1,5 @@
 # recursion in python is define as the function calling itself for example fabonci series and factorial of an number
-
+'''
 def fabonaci(num):
   if num == 1 or num == 0:
     return num
@@ -9,6 +9,7 @@ def fabonaci(num):
 number = int(input("Enter number for print its  fabonaci series "))
 result = fabonaci(number)
 print("the fabonaci series is : ",result , sep="")
+'''
 '''
 fib(4) + fib(5)
 fib(2)+fib(3)+fib(5)
@@ -24,3 +25,4 @@ def factorial(num):
     return num * factorial(num -1)
 print(factorial(5))
 '''
+

@@ -17,3 +17,8 @@ def factorial(num):
     return 1
   else:
     return num * factorial(num -1)
+
+
+def is_even(num):
+  if num % 2 == 0:
+    return "given num is even "
