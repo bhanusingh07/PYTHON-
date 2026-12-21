@@ -17,11 +17,10 @@ fib(0)+fib(1)+fib(3)+fib(5)
 0 + 1 + 1 + 0 + 1 + fib(3)+fib(4)
 0 + 1 + 1 + 0 + 1 + 1 + 0 + 1 + 0 + 1 + fib(3)
 0 + 1 + 1 + 0 + 1 + 1 + 0 + 1 + 0 + 1 + 1 + 1 
-
-'''
 def factorial(num):
   if num == 1 or num == 0:
     return 1
   else:
     return num * factorial(num -1)
 print(factorial(5))
+'''

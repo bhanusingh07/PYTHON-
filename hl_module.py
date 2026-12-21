@@ -12,13 +12,8 @@ def cal_percentage(n,m):
   return f"your percentage is ,{percentage}"
 
 
-
-
-
-
-
 def factorial(num):
-  if num == 0 or num ==1 :
-    return 1 
+  if num == 1 or num == 0:
+    return 1
   else:
-    return num * factorial(num)
+    return num * factorial(num -1)
