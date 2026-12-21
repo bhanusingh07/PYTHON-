@@ -2,7 +2,7 @@
 import math
 import hl_module
 #Q1: even or odd 
-'''
+
 def even_odd(num):
   if (num%2 ) == 0:
     print("Input is even",num)
@@ -45,8 +45,8 @@ match operation:
    case 3:
       print("ADDITON is :",value/value_sec)
    case 4:
-      print("ADDITON is :",value*value_sec)'''
-'''
+      print("ADDITON is :",value*value_sec)
+
 num_table = int(input("Enter number for generate table : "))
 for  i in range(1,11):
    print(num_table ,"X ",i,  "=",i*num_table)
@@ -65,7 +65,7 @@ print(hl_module.factorial(5))
 '''
 
 # prectice questions coveering function lambda function recursion module pip variable scope and docstring 
-
+'''
 def greet():
   return f"Helow , python learners ! "
 
@@ -93,9 +93,9 @@ print(sum(5,9))
 
 def sum_of_all(num):
   if num == 0:
-     return num
+     return 0
   else:
-   return num + sum_of_all(num-1)
+   return num%10 + sum_of_all(num//10)
 val_asked = int(input("Entere value to get the sum of all digilt : "))
 result = sum_of_all(val_asked)
 print(f"the sum of all digit of input are : {result} ")
@@ -106,7 +106,7 @@ def square_root(num):
 
 num = int(input("Entere valure to find out the square root of it "))
 print(square_root(num))
-print(math.radians(90))
+print(math.sin(math.radians(90)))
 
 print(hl_module.is_even(4))
 
@@ -127,4 +127,8 @@ def fabonacci_num(n):
    return fabonacci_num(n-2) + fabonacci_num(n-1)
 print(fabonacci_num(9))
 
- 
+
+square  = lambda x:x*x
+list1 =  [1, 2, 3, 4, 5]
+print(list(map(square,list1)))
+
