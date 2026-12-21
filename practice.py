@@ -58,4 +58,6 @@ import hl_module
 n = int(input("enter total number obtained : "))
 m = int(input("enter total number of subjects : "))
 
-print(hl_module.cal_percentage(n,m))
+import hl_module 
+
+print(hl_module.factorial(5))

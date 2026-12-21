@@ -12,3 +12,4 @@ def cal_sum(a,b):
 
 print(cal_sum(2,3)) # output = 5
 print(x) #output is 1 
+
