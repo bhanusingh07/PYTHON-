@@ -237,6 +237,8 @@ print(f"the most expensive product is '{max_product_price}' and with '{price}'")
 
 '''
 # Write a program that merges two dictionaries into one.
+# method 1
+'''
 def marging_dist(dist1,dist2):
   return {**dist1 ,**dist2}
 
@@ -244,6 +246,9 @@ d1 = {"A":2,"b":2}
 d2 = {"c":2,"d":2}
 
 print(marging_dist(d1,d2))
-
+# method 2 
 d1.update(d2)
 print(d1)
+
+'''
+
