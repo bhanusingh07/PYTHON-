@@ -249,6 +249,7 @@ print(marging_dist(d1,d2))
 # method 2 
 d1.update(d2)
 print(d1)
-
 '''
+
+
 
