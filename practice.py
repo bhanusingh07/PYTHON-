@@ -1,4 +1,5 @@
 # PRACTICING PROGRAMS ..... 
+'''
 import math
 import hl_module
 #Q1: even or odd 
@@ -62,10 +63,10 @@ m = int(input("enter total number of subjects : "))
 print(hl_module.cal_percentage(n,m))
 print(hl_module.factorial(5))
 
-'''
+
 
 # prectice questions coveering function lambda function recursion module pip variable scope and docstring 
-'''
+
 def greet():
   return f"Helow , python learners ! "
 
@@ -132,3 +133,117 @@ square  = lambda x:x*x
 list1 =  [1, 2, 3, 4, 5]
 print(list(map(square,list1)))
 
+
+#  prectice of data_structure in python 
+
+fruits = ["apple", "banana", "cherry"] 
+print(fruits[0])
+fruits[1] = "Oranges"
+print(len(fruits))
+print(fruits)
+
+number = []
+for i in range(1,11):
+  number.append(i)
+print(number) 
+
+number2 = [i for i in range(1, 12)]
+print(number2)
+
+numbers = [5, 2, 9, 1, 7] 
+numbers.append(10)
+
+print(numbers)
+numbers.sort()
+print(numbers)
+numbers.remove(2)
+print(numbers)
+
+names = ["Alice"," Bob","Charlie"]
+#names.insert("David",0) error 
+names.insert(1,"David")
+#print(names)
+print(names)
+
+coordinates = (10, 20)
+print(coordinates[0])
+print(coordinates[1])
+
+coorlist = list(coordinates)
+coorlist[0] = 20
+coorlist[1] = 10
+
+coordinates = tuple(coorlist)
+print(coordinates)
+
+
+
+my_set = {1,2,3,4,3}
+print(my_set)# output = 1,2,3,4
+
+my_set.add(5)
+print(my_set)
+my_set.remove(2)
+print(my_set)
+print(my_set.__contains__(4))
+
+
+a = {1, 2, 3}
+b = {3, 4, 5}
+
+print(a.union(b))
+print(a.intersection(b))
+print(a.difference(b))
+
+student = {"name": "John", "age": 20, "grade": "A"}
+print(student["name"])
+
+student["grade"] = "A+"
+print(student)
+student["City"] = "Delhi"
+
+print(student)
+
+friends = {"bhanu":5836,"nanu":485768 ,"jatin": 94837 }
+print(friends.keys())
+print(friends.values())
+for key,value in friends.items():
+  print(key ,value)
+'''
+
+#BONUS CHALLANGES 
+# Write a program that takes a list of numbers and removes all duplicates using a set :
+'''
+def remove_duplicate(number):
+  return list(set(number))
+
+num = [1,2,3,4,5,32,2,2,1,34,5]
+removed_dup = remove_duplicate(num)
+
+print("Original list :",num)
+print("filltered list :",removed_dup)
+'''
+# Given a dictionary of products and their prices, find the product with the highest price.
+
+#product = {"Phone": 576 , "charger": 374 , "banana":5783 , "apple": 84357}
+'''
+def maximum_price_product(product):
+  return max(product.items(),key = lambda x:x[1])
+
+product = {"Phone":576 , "charger":374 , "banana":5783 , "apple":84357}
+
+max_product_price , price = maximum_price_product(product)
+print(f"the most expensive product is '{max_product_price}' and with '{price}'") 
+
+'''
+# Write a program that merges two dictionaries into one.
+def marging_dist(dist1,dist2):
+  return {**dist1 ,**dist2}
+
+d1 = {"A":2,"b":2}
+d2 = {"c":2,"d":2}
+
+print(marging_dist(d1,d2))
+
+d1.update(d2)
+print(d1)
