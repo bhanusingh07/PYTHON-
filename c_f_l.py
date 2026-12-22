@@ -8,7 +8,7 @@ if (a >19 ):
 elif(a == 19):
   print("Apply for voter Id card first : ")
 elif(a == 0):
-  print("Lwda pakad")
+  print("bus pakad")
 else:
   print("you can not vote ;( ")
 '''
@@ -16,13 +16,13 @@ else:
 '''
 match a :
   case 1 :
-     print("laawde paida to ho ja phale ")
+     print(" paida to ho ja phale ")
   case 18:
-     print("18 ka ho gya to kya voter card to banwa phale jhatuu")
+     print("18 ka ho gya hai voter id to banwa le")
   case 19:
     print("you can vote now :)")
   case _:
-    print("Lawde gaad mara koi bhi button daba vote to modi ji ko hi jaye gi ;)")
+    print("koi bhi button daba vote to modi ji ko hi jaye gi ;)")
 
 
 # FOR LOOP : used to itrate over a list arrray etc...
