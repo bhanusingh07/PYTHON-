@@ -26,3 +26,4 @@ class ngo:
 employ1 = ngo("NARI SAKTI ",500000,2024)
 employ1.info()
 employ1.worker()
+
