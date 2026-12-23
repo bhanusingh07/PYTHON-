@@ -14,8 +14,6 @@ class vector:
   def __add__(self, p):
     return vector((self.x + p.x), self.y + p.y)
 
- 
-
 vector1 = vector(55,55)
 vector2 = vector(54,65)
 # p = vector1 + vector2  if i dont use the __add__ operator then it gave me an error of " unsupported operand type(s) for +: 'vector' and 'vector'"
