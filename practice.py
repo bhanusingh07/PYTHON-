@@ -252,4 +252,17 @@ print(d1)
 '''
 
 
+class Animal:
+  def __init__(self,name):
+    self.name = name
+  def speak(self):
+    print({self.name})
+class Dog(Animal):
+ def speak(self):
+   print(self.name)
+ def __repr__(self):
+   return f"the name of the dog is { self.name}" 
 
+d1 = Dog("Rex")  
+d1.speak()
+print(repr(d1))
